@@ -1,0 +1,1 @@
+package com.example.bookstore.controller;import org.springframework.stereotype.*;@Controller public class BookController{}

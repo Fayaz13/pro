@@ -1,0 +1,1 @@
+package com.example.bookstore.model;import jakarta.persistence.*;@Entity public class Inventory{@Id @GeneratedValue public int id;public int quantity;public String status;}

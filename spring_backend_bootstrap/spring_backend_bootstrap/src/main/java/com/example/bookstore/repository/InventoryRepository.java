@@ -1,0 +1,1 @@
+package com.example.bookstore.repository;import org.springframework.data.jpa.repository.*;import com.example.bookstore.model.Inventory;public interface InventoryRepository extends JpaRepository<Inventory,Integer>{}

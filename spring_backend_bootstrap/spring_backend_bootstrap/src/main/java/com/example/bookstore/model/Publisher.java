@@ -1,0 +1,1 @@
+package com.example.bookstore.model;import jakarta.persistence.*;@Entity public class Publisher{@Id @GeneratedValue public int id;public String name,address;}
